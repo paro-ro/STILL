@@ -1,0 +1,51 @@
+<!DOCTYPE html><html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>STILL</title><style>
+body{
+font-family: Arial, sans-serif;
+background:#0f172a;
+color:white;
+text-align:center;
+padding:30px;
+}
+
+button{
+padding:15px;
+margin:10px;
+font-size:18px;
+border:none;
+border-radius:10px;
+background:#22c55e;
+color:white;
+}
+
+#mensaje{
+margin-top:30px;
+font-size:22px;
+}
+</style></head><body><h1>STILL</h1>
+<p>Sistema de decisión consciente</p><button onclick="pausa()">PAUSA</button>
+<button onclick="claridad()">CLARIDAD</button>
+<button onclick="decision()">DECISIÓN</button>
+
+<div id="mensaje"></div><script>
+
+function pausa(){
+document.getElementById("mensaje").innerHTML =
+"Respira profundo 3 veces. No reacciones todavía.";
+}
+
+function claridad(){
+document.getElementById("mensaje").innerHTML =
+"Pregúntate:<br>¿Qué pasó realmente?<br>¿Qué estoy sintiendo?<br>¿Qué resultado quiero?";
+}
+
+function decision(){
+document.getElementById("mensaje").innerHTML =
+"Ahora elige una respuesta consciente.";
+}
+
+</script></body>
+</html>
